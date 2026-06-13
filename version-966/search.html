@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>搜索电影-国产电影视频免费在线观看：高清大片推荐片单-热播国产剧</title>
+<meta name="description" content="搜索国产电影、高清大片、热播国产剧、标签、地区和年份，快速进入影片详情页播放。">
+<meta name="keywords" content="搜索电影,国产电影搜索,高清大片,国产电影视频免费在线观看：高清大片推荐片单-热播国产剧,国产,视频,免费,在线观看,高清,影视大全">
+<meta property="og:title" content="搜索电影-国产电影视频免费在线观看：高清大片推荐片单-热播国产剧">
+<meta property="og:description" content="搜索国产电影、高清大片、热播国产剧、标签、地区和年份，快速进入影片详情页播放。">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="./assets/base.css">
+<link rel="stylesheet" href="./assets/site.css">
+
+</head>
+<body class="min-h-screen bg-gradient-to-b from-purple-50 via-pink-50 to-white">
+<header class="sticky top-0 z-50 bg-gradient-to-r from-purple-600 via-pink-500 to-purple-400 shadow-lg">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between h-16">
+      <a class="flex items-center gap-2 text-white font-bold text-xl hover:scale-105 transition-transform" href="./index.html" aria-label="国产高清剧集大全">
+        <span class="logo-mark">▶</span>
+        <span class="bg-clip-text text-transparent bg-gradient-to-r from-white to-purple-100">国产高清剧集大全</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6" aria-label="主导航">
+        <a class="text-white hover:text-purple-100 transition-colors " href="./index.html">首页</a>
+<a class="text-white hover:text-purple-100 transition-colors " href="./categories.html">电影分类</a>
+<a class="text-white hover:text-purple-100 transition-colors " href="./ranking.html">排行榜</a>
+<a class="text-white hover:text-purple-100 transition-colors font-bold" href="./search.html">搜索</a>
+<a class="text-white hover:text-purple-100 transition-colors " href="./about.html">关于</a>
+      </nav>
+      <form class="hidden md:flex items-center gap-4 relative" action="./search.html" method="get">
+        <input class="pl-4 pr-10 py-2 rounded-full bg-white/20 backdrop-blur-sm text-white placeholder-purple-100 focus:outline-none focus:ring-2 focus:ring-white/50 w-48 transition-all focus:w-64" type="search" name="q" placeholder="搜索电影..." aria-label="搜索电影">
+        <button class="absolute right-3 top-1/2 -translate-y-1/2 text-white hover:text-purple-100" type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <button class="md:hidden text-white p-2 mobile-menu-button" type="button" aria-expanded="false" aria-label="打开导航">☰</button>
+    </div>
+    <div class="md:hidden pb-4 space-y-3 mobile-menu-panel" hidden>
+      <form class="relative" action="./search.html" method="get">
+        <input class="w-full pl-4 pr-10 py-2 rounded-full bg-white/20 backdrop-blur-sm text-white placeholder-purple-100 focus:outline-none focus:ring-2 focus:ring-white/50" type="search" name="q" placeholder="搜索电影..." aria-label="搜索电影">
+        <button class="absolute right-3 top-1/2 -translate-y-1/2 text-white" type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <nav aria-label="移动端导航">
+        <a class="block text-white hover:text-purple-100 py-2" href="./index.html">首页</a>
+<a class="block text-white hover:text-purple-100 py-2" href="./categories.html">电影分类</a>
+<a class="block text-white hover:text-purple-100 py-2" href="./ranking.html">排行榜</a>
+<a class="block text-white hover:text-purple-100 py-2" href="./search.html">搜索</a>
+<a class="block text-white hover:text-purple-100 py-2" href="./about.html">关于</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main>
+<section class="bg-gradient-to-r from-purple-600 via-pink-500 to-purple-400 text-white py-12">
+  <div class="container mx-auto px-4">
+    <h1 class="text-4xl font-bold mb-6">搜索电影</h1>
+    <form class="max-w-2xl relative search-page-form" action="./search.html" method="get">
+      <input class="w-full pl-12 pr-4 py-4 rounded-full text-gray-800 focus:outline-none focus:ring-4 focus:ring-white/50 text-lg" type="search" name="q" placeholder="搜索电影、标签、地区..." aria-label="搜索电影">
+      <span class="absolute left-4 top-1/2 -translate-y-1/2 w-6 h-6 text-gray-400">⌕</span>
+      <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-2 rounded-full hover:from-purple-700 hover:to-pink-700 transition-all" type="submit">搜索</button>
+    </form>
+  </div>
+</section>
+<section class="container mx-auto px-4 py-8">
+  <div class="mb-6 search-status">
+    <h2 class="text-2xl font-bold text-gray-800 mb-2">热门推荐</h2>
+    <p class="text-gray-600">输入关键词后可按片名、地区、年份、类型、标签快速查找。</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 search-results">
+    <article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="虫虫特工队" data-tags="昆虫 特工 搞笑 团队合作 环保" data-region="美国" data-year="2023" data-genre="喜剧、冒险">
+  <a class="movie-card-link" href="./movie-0515.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./65.jpg" alt="虫虫特工队" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">高清大片</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">虫虫特工队</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">一只被驱逐的蚂蚁特工,必须带领一支杂牌虫虫小队,摧毁黄蜂军团的生化武器。</p>
+      <p class="text-xs text-gray-500">2023 · 美国 · 动画电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="美国最恐怖的宠物" data-tags="基因改造 宠物 怪物" data-region="美国" data-year="2023" data-genre="恐怖,惊悚">
+  <a class="movie-card-link" href="./movie-1739.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./89.jpg" alt="美国最恐怖的宠物" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">喜剧家庭</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">美国最恐怖的宠物</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">女孩网购了一只迷你章猫宠物,但它每晚都会长大一圈,且开始猎杀活物。</p>
+      <p class="text-xs text-gray-500">2023 · 美国 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="斯克鲁奇先生的坏坏名单" data-tags="圣诞 反转 黑色幽默 救赎" data-region="英国" data-year="2023" data-genre="喜剧,奇幻">
+  <a class="movie-card-link" href="./movie-1006.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./106.jpg" alt="斯克鲁奇先生的坏坏名单" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">纪录文艺</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">斯克鲁奇先生的坏坏名单</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">吝啬鬼斯克鲁奇死后发现,自己竟上了地狱的“VIP整蛊黑名单”。</p>
+      <p class="text-xs text-gray-500">2023 · 英国 · 剧集</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="爱情与战争" data-tags="抗战 电报员 错位时空 隔空相爱 永不寄出的信" data-region="中国大陆" data-year="2024" data-genre="战争/爱情">
+  <a class="movie-card-link" href="./movie-0579.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./129.jpg" alt="爱情与战争" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">国产精选</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">爱情与战争</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">1937年的战地电报员与2023年的网络安全专家,通过一台旧电台跨越时空相爱了。</p>
+      <p class="text-xs text-gray-500">2024 · 中国大陆 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="明日之歌" data-tags="香港 老人 音乐 追梦 治愈" data-region="中国香港" data-year="2024" data-genre="剧情,音乐,家庭">
+  <a class="movie-card-link" href="./movie-1054.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./4.jpg" alt="明日之歌" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">年代剧情</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">明日之歌</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">七十岁的独居老人年轻时是粤语片配乐师,老了住进养老院后,带着一群老人组建了摇滚乐队。</p>
+      <p class="text-xs text-gray-500">2024 · 中国香港 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="相逢是有缘" data-tags="缘分 错过 电车 老年" data-region="中国香港" data-year="2024" data-genre="爱情,剧情">
+  <a class="movie-card-link" href="./movie-1835.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./35.jpg" alt="相逢是有缘" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">动作冒险</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">相逢是有缘</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">一对年轻时互相暗恋却错过的男女,在65年后因为一张旧电车票而重逢,两人都已丧偶。</p>
+      <p class="text-xs text-gray-500">2024 · 中国香港 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="魔夜情狂" data-tags="都市传说 一夜情 魔法诅咒" data-region="中国台湾" data-year="2025" data-genre="爱情/奇幻/情色">
+  <a class="movie-card-link" href="./movie-1851.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./51.jpg" alt="魔夜情狂" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">喜剧家庭</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">魔夜情狂</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">每个满月之夜,他和不同的女人疯狂做爱,天亮后对方会完全忘记他,直到他遇到了一个同样无法被遗忘的女人。</p>
+      <p class="text-xs text-gray-500">2025 · 中国台湾 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="再见钟情" data-tags="失忆 暗恋成真 时间重置 甜虐交加" data-region="中国大陆" data-year="2024" data-genre="爱情/奇幻">
+  <a class="movie-card-link" href="./movie-1208.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./8.jpg" alt="再见钟情" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">喜剧家庭</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">再见钟情</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">每次车祸失忆都会忘记丈夫的女人,却在每一次重新认识他时,都义无反顾地爱上了他。</p>
+      <p class="text-xs text-gray-500">2024 · 中国大陆 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="从容的快板" data-tags="古典乐 天才 心理博弈 高智商对决" data-region="意大利" data-year="2024" data-genre="悬疑,音乐">
+  <a class="movie-card-link" href="./movie-1988.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./38.jpg" alt="从容的快板" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">都市爱情</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">从容的快板</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">世界顶级钢琴家收到匿名乐谱,他每弹奏一次,就有一名观众按照曲谱指示的方式离奇死亡。</p>
+      <p class="text-xs text-gray-500">2024 · 意大利 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="无口的森田小姐第二季" data-tags="社交焦虑 校园 成长 无声喜剧 温暖" data-region="日本" data-year="2023" data-genre="日常,治愈,喜剧">
+  <a class="movie-card-link" href="./movie-0529.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./79.jpg" alt="无口的森田小姐第二季" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">喜剧家庭</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">无口的森田小姐第二季</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">沉默少女森田的内心OS依旧炸裂,一封被风吹走的情书却让她被迫开口说出本季第一句话。</p>
+      <p class="text-xs text-gray-500">2023 · 日本 · 动画剧集</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="我的双面童年" data-tags="童年视角 阿根廷军政府 政治隐喻 成长 压抑" data-region="阿根廷" data-year="2011" data-genre="剧情/历史">
+  <a class="movie-card-link" href="./movie-0998.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./98.jpg" alt="我的双面童年" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">都市爱情</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">我的双面童年</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">十岁男孩眼中的天堂,其实是父母用谎言为他编织的地狱。</p>
+      <p class="text-xs text-gray-500">2011 · 阿根廷 · 电影</p>
+    </div>
+  </a>
+</article>
+<article class="movie-card group block rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 bg-white" data-title="方子传" data-tags="古典文学改编 欲望与背叛 朝鲜时代 三角关系" data-region="韩国" data-year="2010" data-genre="剧情/情色/历史">
+  <a class="movie-card-link" href="./movie-0420.html">
+    <div class="relative overflow-hidden movie-card-cover">
+      <img class="w-full object-cover transition-transform duration-500 group-hover:scale-110" src="./120.jpg" alt="方子传" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+      <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <span class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center transform scale-0 group-hover:scale-100 transition-transform duration-300"><span class="w-8 h-8 text-purple-600 ml-1">▶</span></span>
+      </div>
+      <span class="absolute top-2 left-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xs px-2 py-1 rounded-full">高清大片</span>
+      
+    </div>
+    <div class="p-4">
+      <h2 class="font-bold text-gray-800 mb-2 line-clamp-2 group-hover:text-purple-600 transition-colors">方子传</h2>
+      <p class="text-sm text-gray-600 line-clamp-2 mb-2">一名出身卑贱的书生为爱卷入权贵斗争,却不知自己只是他人欲望棋盘上的一枚棋子。</p>
+      <p class="text-xs text-gray-500">2010 · 韩国 · 电影</p>
+    </div>
+  </a>
+</article>
+  </div>
+  <div class="search-empty text-center py-16" hidden>
+    <div class="text-6xl mb-4">⌕</div>
+    <h2 class="text-2xl font-bold text-gray-800 mb-2">未找到相关内容</h2>
+    <p class="text-gray-600 mb-6">试试其他关键词。</p>
+  </div>
+</section>
+</main>
+<footer class="bg-gradient-to-b from-purple-900 to-purple-950 text-white mt-16">
+  <div class="container mx-auto px-4 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <span class="w-6 h-6 text-pink-400">▶</span>
+          <h2 class="text-xl font-bold">国产高清剧集大全</h2>
+        </div>
+        <p class="text-purple-200 text-sm leading-relaxed">围绕国产电影整理视频资源，提供免费在线观看服务，推荐高清大片片单，支持按主题、口碑筛选并流畅观看电影内容。</p>
+      </div>
+      <div>
+        <h2 class="font-bold mb-4 text-lg">电影分类</h2>
+        <ul class="space-y-2">
+          <li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./cat-hot-picks.html">热门推荐</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./cat-china-cinema.html">国产精选</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./cat-hd-blockbusters.html">高清大片</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./cat-urban-romance.html">都市爱情</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./cat-suspense-crime.html">悬疑犯罪</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./cat-action-adventure.html">动作冒险</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="font-bold mb-4 text-lg">站内导航</h2>
+        <ul class="space-y-2">
+          <li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./index.html">首页</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./categories.html">电影分类</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./ranking.html">排行榜</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./search.html">搜索</a></li>
+<li><a class="text-purple-200 hover:text-pink-300 transition-colors text-sm" href="./about.html">关于</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="font-bold mb-4 text-lg">热播主题</h2>
+        <ul class="space-y-2">
+          <li class="text-purple-200 text-sm">国产电影</li>
+          <li class="text-purple-200 text-sm">高清大片</li>
+          <li class="text-purple-200 text-sm">热播国产剧</li>
+          <li class="text-purple-200 text-sm">口碑推荐</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-purple-800 pt-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-sm text-purple-300 text-center md:text-left">© 2026 国产高清剧集大全. All rights reserved.</p>
+        <p class="text-sm text-purple-300">高清片单 · 流畅观看 · 多端适配</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="./assets/site.js"></script>
+<script src="./assets/search-data.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
